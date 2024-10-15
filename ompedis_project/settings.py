@@ -41,7 +41,7 @@ DEBUG = os.getenv('DEBUG', 'False') == 'True'
 
 
 # Lista de hosts permitidos para acceder al proyecto (usar '*' permite todos los hosts, no recomendado para producción)
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ['ompedis.com', 'www.ompedis.com']
 
 
 # Aplicaciones instaladas en el proyecto
