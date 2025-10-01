@@ -106,9 +106,9 @@ else:
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.postgresql',
-            'NAME': 'nombre_de_tu_bd_local',
-            'USER': 'usuario',
-            'PASSWORD': 'contraseña',
+            'NAME': 'ompedis2',
+            'USER': 'postgres',
+            'PASSWORD': 'manager',
             'HOST': 'localhost',
             'PORT': '5432',
         }
